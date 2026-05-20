@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>IRF 2026 talk</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+		<link rel="stylesheet" href="../../dist/reveal.css" />
+		<link rel="stylesheet" href="../../dist/theme/white.css" id="theme" />
+		<link rel="stylesheet" href="custom.css" />
+
+		<style>
+			/* ── Bibliography styles ───────────────────────────────────── */
+			cite[key] {
+				font-style: italic;
+				font-weight: 800;
+				color: #002d72;
+				line-height: 0;
+			}
+
+			.bibliography {
+				text-align: left;
+				line-height: 1.7;
+				font-size: 30px;
+			}
+
+			ol.bib-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+
+			ol.bib-list li {
+				margin-bottom: 0.6em;
+				padding-left: 2.5em;
+				position: relative;
+			}
+
+			.bib-num {
+				position: absolute;
+				left: 0;
+				font-weight: 700;
+				color: #7ecfff;
+				min-width: 2em;
+			}
+
+			ol.bib-list a {
+				color: #7ecfff;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="reveal">
+			<div class="section-indicator"></div>
+			<div class="slides">
+				<section class="half-bg">
+					<p style="font-style: bold; font-size: 70px">Significant ozone loss during winter 2019/2020 observed from ground based microwave radiometer</p>
+					<p style="font-style: italic; font-size: 50px; margin-top: 100px">2026-05-21 - Kiruna, Sweden</p>
+					<p style="font-size: 50px">Richard Johansson</p>
+					<img class="slide-logo" src="assets/logo.jpg" alt="" />
+				</section>
+
+				<section>
+					<h2>Todays talk</h2>
+					<div style="padding-top: 7%; font-size: 50px">
+						<ol class="roman">
+							<div class="fragment" data-fragment-index="1">
+								<li class="fragment" data-fragment-index="1">Scope of the study and instruments</li>
+								<li class="fragment" data-fragment-index="1">How chemical ozone loss happens</li>
+								<li class="fragment" data-fragment-index="1">Significance of NH winter 2019/2020</li>
+							</div>
+							<div class="fragment" data-fragment-index="2">
+								<li class="fragment" data-fragment-index="2">Data and processing</li>
+								<li class="fragment" data-fragment-index="2">MIRA2 and MLS comparison</li>
+								<li class="fragment" data-fragment-index="2">Chemically induced ozone depletion</li>
+								<li class="fragment" data-fragment-index="2">Conclusions and future</li>
+							</div>
+						</ol>
+					</div>
+				</section>
+
+				<section data-section="i">
+					<h2>Scope of study</h2>
+					<ol class="roman" style="padding-top: 5rem">
+						<li class="fragment" data-fragment-index="1">Compare ozone obtained with MIRA2 with satellite observations</li>
+						<li class="fragment" data-fragment-index="2">Use MIRA2 ozone observations to calculate chemical ozone depletion of winter 2019/2020</li>
+					</ol>
+				</section>
+				<section data-section="i">
+					<h2>MIRA2 and MLS</h2>
+					<div class="split2">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<div class="fragment">
+								<p class="sub-title-slide">MIRA2</p>
+								<ul style="padding-right: 5rem">
+									<li>Ground-based MWR situated at the Swedish Institute of Space Physics in Kiruna</li>
+									<li>Measure ozone from 273.05 GHz emission line</li>
+									<li>Continous measurement since 2014</li>
+								</ul>
+							</div>
+						</div>
+						<div style="flex: 1; text-align: left; padding: 2rem">
+							<div class="fragment">
+								<p class="sub-title-slide">Microwave Limb Sounder (MLS)</p>
+								<ul>
+									<li>MLS onboard Aura satellite</li>
+									<li>MLS measures atmospheric trace gases, including ozone.</li>
+									<li>Covers altitudes from 5 to 120 km.</li>
+									<li>Provides near-global coverage every three days.</li>
+									<li>Serves as a widely used reference dataset for atmospheric research.</li>
+									<li>Continous measurements since 2004</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- Background -->
+				<section data-section="ii">
+					<h2 style="text-align: left">Polar vortex</h2>
+					<div style="display: flex; overflow: hidden; margin-top: 20px">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<div class="fragment" data-fragment-index="1">
+								<ul>
+									<li>Pressure system over polar regions during winters</li>
+									<li>Airmass isolation</li>
+									<li>Low temperatures</li>
+									<li>Polar stratospheric clouds (PSC)</li>
+								</ul>
+							</div>
+							<div class="fragment" data-fragment-index="2">
+								<p class="sub-title-slide" style="margin-bottom: 50px; margin-top: 50px">Polar vortex edge</p>
+								<ol class="roman">
+									<li>Potential vorticity: $Epv$</li>
+									<li>Edge at maximum of $\nabla Epv$ (Fig. 1b)</li>
+								</ol>
+							</div>
+						</div>
+						<div style="flex: 1">
+							<div class="fragment" data-fragment-index="2">
+								<figure>
+									<img src="assets/nash_pv.png" alt="" style="width: 75%; height: auto; margin-top: -3rem" />
+								</figure>
+								<p class="fig-caption" style="max-width: 80%; margin: 0 auto; margin-top: -50px">
+									Figure 1: (a) Ertel's potentialvorticity ($Epv$), (b) the gradient of $Epv$, and (c) the average wind speed along $Epv$ isolines versus equivalent latitude for the
+									450 K isentropic surface <cite key="Nash1996"></cite>
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-section="ii">
+					<h2>PSC Chemistry & Ozone Depletion</h2>
+					<div style="display: flex; overflow: hidden; margin-top: 20px">
+						<div style="flex: 1; padding: 1rem; text-align: left">
+							<div class="fragment" data-fragment-index="1">
+								<p class="sub-title-slide" style="margin-bottom: 50px">Chlorine activation (on PSC surfaces)</p>
+								<ul>
+									<li>$ \mathrm{ClONO_2 + HCl \rightarrow Cl_2 + HNO_3} $ ($T < T_{NAT}$)</li>
+									<li>$ \mathrm{ClONO_2 + H_2O \rightarrow HOCl + HNO_3} $ ($T < T_{ICE}$)</li>
+									<li>$ \mathrm{HOCl + HCl \rightarrow Cl_2 + H_2O} $</li>
+								</ul>
+							</div>
+
+							<div class="fragment" data-fragment-index="2" style="font-size: 40px; margin-top: 80px">
+								<p class="sub-title-slide" style="margin-bottom: 50px">Sunlight triggers ozone depletion:</p>
+								<ol class="roman">
+									<li>$ \mathrm{Cl_2 + h\nu \rightarrow 2Cl\cdot} $</li>
+									<li>$ \mathrm{Cl + O_3 \rightarrow ClO + O_2} $</li>
+									<li>$ \mathrm{ClO + O \rightarrow Cl\cdot + O_2} $</li>
+									<li><b>Net:</b> $ \mathrm{O_3 + O \rightarrow 2O_2} $</li>
+								</ol>
+							</div>
+						</div>
+						<div style="flex: 1; padding: 1rem; margin-top: -2rem" class="fragment" data-fragment-index="1">
+							<div style="margin-left: 3.5rem">
+								<div class="nice-box fragment" data-fragment-index="1" style="text-align: left; margin-right: 30rem">
+									<ul class="results">
+										<li>$T_{NAT} = 195$ K</li>
+										<li>$T_{ICE} = 186$ K</li>
+									</ul>
+								</div>
+							</div>
+							<img src="assets/timelapse_475K.gif" alt="" class="shadow-img" style="width: 800px; height: auto; margin-top: 50px" />
+							<p class="fig-caption">
+								Figure 2: ECMWF reanalysis of polar vortex. Gray shading indicate polar vortex edge from Nash criteria. Outer blue countours show isoterms for $T \leq T_{NAT}$, and
+								inner blue contours for $T \leq T_{ICE}$ <cite key="DMI2020"></cite>
+							</p>
+						</div>
+					</div>
+				</section>
+
+				<section data-section="iii">
+					<h2>Winter 2019/2020</h2>
+					<img src="assets/polarvortex.jpg" alt="" style="width: 85%; height: auto; margin-top: 50px" />
+					<p class="fig-caption" style="max-width: 80%; margin: 0 auto">
+						Figure 3: Daily 50-hPa minimum temperatures north of 40$^\circ$N (a) and the fraction of the lower-stratospheric vortex below the NAT PSC threshold,
+						$V_{\mathrm{NAT}}/V_{\mathrm{vort}}$ (c). Annual summaries show the number of days with $T < T_{\mathrm{NAT}}$ (b) and the November--March mean
+						$V_{\mathrm{NAT}}/V_{\mathrm{vort}}$ (d). Black lines in (a) indicate approximate NAT and ice PSC thresholds; whiskers in (b,d) show the range from a $\pm 1$ K uncertainty in
+						$T_{\mathrm{NAT}}$ <cite key="Lawrence2020"></cite>.
+					</p>
+				</section>
+
+				<section data-section="v">
+					<h2 style="text-align: left">Data selection</h2>
+
+					<div style="display: flex; overflow: hidden; margin-top: 20px">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<div class="fragment" data-fragment-index="1">
+								<ul>
+									<li>Data quality control</li>
+									<li>400 km radius from Kiruna</li>
+									<li>$\pm$ 4 h from MIRA2 measurement</li>
+								</ul>
+							</div>
+							<div class="fragment" data-fragment-index="2">
+								<ul>
+									<li>456 coincident measurements</li>
+									<li>145 when obtained inside polar vortex</li>
+								</ul>
+							</div>
+						</div>
+
+						<div style="flex: 1">
+							<div class="fragment" data-fragment-index="2">
+								<img src="assets/data-sel.jpg" alt="" style="width: 95%; height: auto" />
+								<p class="fig-caption" style="max-width: 95%; margin: 0 auto">
+									Figure 4: Spatial coincidence criteria with all MLS observations (black) and within the polar vortex (red cross) <cite key="Johansson2026"></cite>
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section data-section="iv">
+					<h2>MLS processing</h2>
+					<div style="display: flex; overflow: hidden; margin-top: 20px">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<p class="sub-title-slide fragment" data-fragment-index="1">Vertical resolution</p>
+							<ul>
+								<li class="fragment" data-fragment-index="1">MLS $\Delta z$ is better than MIRA2</li>
+								<li class="fragment" data-fragment-index="2">No meaningful comparison without smoothing</li>
+							</ul>
+							<div class="fragment" , data-fragment-index="3">
+								<p class="blue-nf" style="text-align: center; margin-top: 50px; margin-bottom: 50px"></p>
+								<ol class="roman">
+									<li>Regrid MLS to MIRA2</li>
+									<li>Match AVK</li>
+									<li>Smooth MLS:</li>
+								</ol>
+							</div>
+							<div style="margin-top: 300px" class="fragment" data-fragment-index="3">
+								<div class="nice-box">
+									<p>$\mathbf{x}_d = \mathbf{x_a}+\mathbf{A}(\mathbf{x_h - x_a})$</p>
+								</div>
+							</div>
+						</div>
+
+						<div style="flex: 2">
+							<div class="fragment" data-fragment-index="3">
+								<img src="assets/fig02.png" style="max-width: 90%; height: auto" />
+								<p class="fig-caption" style="max-width: 85%; margin: 0 auto">
+									Figure 5: a) show $O_3$ profile comparison between MIRA2 and MLS, while b) show MIRA2 vertical resolution and c) show MIRA2 averaging kernel and measurement
+									response
+									<cite key="Johansson2026"></cite>
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-section="v">
+					<h2>MIRA2 and MLS timeseries</h2>
+					<div style="display: flex; overflow: hidden; margin-top: 20px">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<div style="text-align: left; margin-top: 50px">
+								<ul>
+									<li class="fragment" data-fragment-index="1">Daily mean of all coincident meansurements</li>
+									<li class="fragment" data-fragment-index="2">Comparisons on four pressure levels:</li>
+								</ul>
+								<div class="fragment" data-fragment-index="2">
+									<ol class="roman" , style="position: relative">
+										<li>74 hPa</li>
+										<li>56 hPa</li>
+										<li>10 hPa</li>
+										<li style="padding-bottom: 50px">1 hPa</li>
+									</ol>
+								</div>
+								<div class="fragment" data-fragment-index="4">
+									<div class="nice-box">
+										<ul class="results" style="position: relative">
+											<li>Generally in good agreement</li>
+											<li>Mostly within $\pm \sigma$</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div style="flex: 2">
+							<div class="fragment" data-fragment-index="3" style="padding-left: 1rem">
+								<img src="assets/fig03.png" alt="" style="width: 80%; height: auto; margin-top: -100px" />
+								<p class="fig-caption" style="max-width: 80%; margin: 0 auto; margin-top: -50px">
+									Figure 6: Comparison of coincident $\mathrm{O_3}$ measurements from MIRA2 <cite key="Johansson2026"></cite> and MLS <cite key="mlsL2O3"></cite> between 1 October
+									2019 and 30 April 2020 at four pressure levels: 1, 10, 56, and 74 hPa (panels a–d).
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section data-section="vi">
+					<h2>Vertical coordinate</h2>
+					<div class="split2">
+						<div style="flex: 1; padding 2rem; text-align: left;"></div>
+						<div style="flex: 2; text-align: left">
+							<div class="fragment" data-fragment-index="1" style="margin-top: 10rem">
+								<ul>
+									<li>Evaluated on isentropic surface of potential temperature:</li>
+								</ul>
+								<div style="margin-left: 30%; margin-bottom: 50px">
+									<p class="nice-box" style="margin-right: 50%">$\theta = T\begin{pmatrix}\dfrac{P_0}{P}\end{pmatrix}^{R/c_p}$</p>
+								</div>
+							</div>
+							<ul>
+								<li class="fragment" data-fragment-index="2">Easier comparison with previous studies</li>
+								<li class="fragment" data-fragment-index="3">Easier air-parcel tracking</li>
+							</ul>
+						</div>
+						<div style="flex: 1; text-align: left"></div>
+					</div>
+				</section>
+
+				<section data-section="vi">
+					<h2>Change in ozone</h2>
+					<div class="split2">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<ul>
+								<li class="fragment" data-fragment-index="1">Calculated from daily means</li>
+								<li class="fragment" data-fragment-index="2">Measurements obtained within the polar vortex</li>
+								<li class="fragment" data-fragment-index="3">Change from two sources:</li>
+							</ul>
+							<div class="fragment" data-fragment-index="3">
+								<ol class="roman">
+									<li>Dynamics</li>
+									<li>Chemistry</li>
+								</ol>
+							</div>
+							<p class="blue-nf fragment" data-fragment-index="4" style="padding-top: 10rem; padding-left: 15rem; padding-bottom: 1rem"></p>
+							<div class="fragment" data-fragment-index="4">
+								<div class="nice-box" style="margin-right: 29rem; margin-left: 4rem">
+									<p>$\Delta O_3 = O_{3P} - O_{3M}$</p>
+								</div>
+								<p class="blue-nf fragment" data-fragment-index="5" style="margin-top: -5.7rem; margin-left: 45rem"></p>
+							</div>
+						</div>
+						<div style="flex: 1; text-align: left">
+							<div style="padding-top: 31rem">
+								<div class="nice-box fragment" data-fragment-index="5" style="margin-right: 22rem">
+									<p class="fragment" data-fragment-index="5" style="padding-left: 1rem">Dynamics: $O_{3P}$</p>
+									<p class="fragment" data-fragment-index="6" style="padding-left: 1rem">Dynamics + Chemistry: $O_{3M}$</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-section="vi">
+					<h2>Tracer relation</h2>
+					<div class="split2">
+						<div style="flex: 1; padding-left: 2rem; text-align: left">
+							<div style="padding-bottom: 18rem">
+								<ul>
+									<li class="fragment" data-fragment-index="1">Use chemically inert for tracking dynamics</li>
+									<li class="fragment" data-fragment-index="2">Nitrous oxide ($N_2O$)</li>
+									<li class="fragment" data-fragment-index="3">Workflow to calculate $\Delta O_3$:</li>
+								</ul>
+							</div>
+							<div>
+								<ol class="roman">
+									<li class="fragment" data-fragment-index="3">Get $N_2O$ / $O_3$ reference function</li>
+									<li class="fragment" data-fragment-index="4">Calculate $O_{3P}$ from $N_2O$</li>
+									<li class="fragment" data-fragment-index="5">Get $O_{3M}$ from MIRA2</li>
+									<li class="fragment" data-fragment-index="6">Calculate chemically induced loss $\Delta O_3$</li>
+								</ol>
+							</div>
+						</div>
+
+						<div style="flex: 1; text-align: left">
+							<div class="fragment" data-fragment-index="3">
+								<img src="assets/test_fit.png" alt="" />
+								<p class="fig-caption" style="max-width: 100%; height: auto; margin-top: -2rem">
+									Figure 7: $N_2O-O_3$ reference function (black) with observations from MLS and MIRA2 (red scatter). Data is obtained from 2019-12-09 within the polar vortex and
+									between 410 and 600 $K$ <cite key="Johansson2026"></cite>
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section data-section="vi">
+					<h2>Ozone loss during winter 2019/2020</h2>
+					<div class="split2">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<ul>
+								<li class="fragment" data-fragment-index="1">$\Delta O_3$ evaluated from early December 2019 to mid April 2020</li>
+								<li class="fragment" data-fragment-index="2">Evaluated on isentropic surface of 475 K</li>
+							</ul>
+						</div>
+						<div style="flex: 2; text-align: left">
+							<div class="fragment" data-fragment-index="1" style="padding-left: 10rem">
+								<img src="assets/loss.png" style="width: 200rem" />
+								<p class="fig-caption" , style="margin-top: -2rem">
+									Figure 8: Cumulative chemically induced ozone loss ($\Delta O_3=O_{3P} - O_{3M}$) at the 475 K isentropic level derived from MIRA2 observations. Shaded region
+									indicate total retrieval uncertainty $\sigma$ <cite key="Johansson2026"></cite>.
+								</p>
+							</div>
+							<div style="padding-left: 10rem; padding-top: 5rem">
+								<div class="nice-box fragment" data-fragment-index="3" style="margin-right: 12rem">
+									<ul class="results">
+										<li>Maximum loss observed early April 2020</li>
+										<li>Chemical induced loss of $2.04\pm 0.91$ ppmv</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section data-section="vii">
+					<h2>Conclusions</h2>
+					<div style="text-align: left; margin-top: 3rem">
+						<ul class="results" style="padding: 2rem">
+							<li class="fragment" data-fragment-index="1" style="padding-bottom: 1rem">MIRA2 and MLS agree well</li>
+							<li class="fragment" data-fragment-index="2">Observed ozone loss ($2.04 \pm 0.91$) from MIRA2 also agree with previous studies:</li>
+						</ul>
+					</div>
+					<ol class="roman fragment" data-fragment-index="2" style="padding-top: 1rem">
+						<li>MLS studies show maximum loss of $2.8$ ppm at 460 K <cite key="Manney2020"></cite></li>
+						<li>Transport and chemistry models show loss of $2.3-2.6$ ppm <cite key="Wohltmann2020"></cite></li>
+					</ol>
+				</section>
+
+				<section data-section="vii">
+					<h2>Furture work</h2>
+					<div class="split2">
+						<div style="flex: 1; padding: 2rem; text-align: left">
+							<p class="sub-title-slide fragment" data-fragment-index="1">This study</p>
+							<ul>
+								<li class="fragment" data-fragment-index="1">Under peer review</li>
+								<li class="fragment" data-fragment-index="2">First comments are positive</li>
+								<li class="fragment" data-fragment-index="3">Revision and publication during summer</li>
+							</ul>
+
+							<p class="sub-title-slide fragment" data-fragment-index="4" style="padding-top: 2rem">Water vapour retrievals</p>
+							<ul>
+								<li class="fragment" data-fragment-index="4">Guest instrument: WASPAM</li>
+								<li class="fragment" data-fragment-index="5">Measure $\mathrm{H_2O}$ at 22.235 GHz</li>
+							</ul>
+						</div>
+						<div style="flex: 2">
+							<div class="fragment" data-fragment-index="5" style="padding-left: 15rem">
+								<img src="assets/250204_10h.png" />
+								<p class="fig-caption" style="margin-top: -2rem; padding-left: 1rem">
+									Figure 9: WASPAM spectra of water vapour line centered at 22.235 GHz. Spectra is obtained from 10h integration centered at midnight 2025-02-04
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h2>References</h2>
+					<div class="bibliography"></div>
+				</section>
+			</div>
+		</div>
+
+		<script src="../../dist/reveal.js"></script>
+		<script src="../../dist/plugin/math.js"></script>
+
+		<!-- Reveal.js core -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+		<script src="plugin/bibliography/bibliography.js"></script>
+		<script>
+			Reveal.initialize({
+				history: true,
+				transition: 'linear',
+				slideNumber: 'c/t',
+				center: false,
+				controls: false,
+				width: 1920,
+				height: 1080,
+
+				// MathJax2 configuration (commented out)
+				/*
+			         mathjax2: {
+			             config: 'TeX-AMS_HTML-full',
+			             TeX: {
+			                 Macros: {
+			                     R: '\\mathbb{R}',
+			                     set: ['\\left\\{#1 \\; ; \\; #2\\right\\}', 2],
+			                 },
+			             },
+			         },
+			         */
+
+				// MathJax4 configuration
+				mathjax4: {
+					tex: {
+						inlineMath: [
+							['$', '$'],
+							['\\(', '\\)'],
+						],
+						displayMath: [
+							['$$', '$$'],
+							['\\[', '\\]'],
+						],
+						macros: {
+							R: '\\mathbb{R}',
+							set: ['\\left\\{#1 \\; ; \\; #2\\right\\}', 2],
+						},
+					},
+					options: {
+						skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+					},
+					output: {
+						font: 'mathjax-stix2',
+						displayOverflow: 'linebreak',
+						linebreaks: {
+							// options for when overflow is linebreak
+							inline: true, // true for browser-based breaking of inline equations
+							width: '100%', // a fixed size or a percentage of the container width
+							lineleading: 0.2, // the default lineleading in em units
+							LinebreakVisitor: null, // The LinebreakVisitor to use
+						},
+					},
+				},
+				bibliography: {
+					bibtex: 'refs.bib', // path to your .bib file
+					style: 'ieee', // 'apa' | 'ieee' (visual only, same output for now)
+				},
+
+				// There are four typesetters available
+				// RevealMath.MathJax2 (default)
+				// RevealMath.MathJax3
+				// RevealMath.MathJax4
+				// RevealMath.KaTeX
+				//
+				// This example uses MathJax4 with macros support
+				// More info at https://revealjs.com/math/
+				plugins: [RevealMath.MathJax4, RevealBibliography],
+			});
+			// ── Bibliography plugin config ──────────────────────────────
+		</script>
+		<script>
+			Reveal.on('slidechanged', updateSectionIndicator);
+			Reveal.on('ready', updateSectionIndicator);
+
+			function updateSectionIndicator(event) {
+				const slide = event.currentSlide || Reveal.getCurrentSlide();
+				const section = slide.getAttribute('data-section') || '';
+
+				document.querySelector('.section-indicator').textContent = section;
+			}
+		</script>
+	</body>
+</html>

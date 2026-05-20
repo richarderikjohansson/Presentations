@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>My Presentation</title>
+
+		<!-- Reveal.js from CDN -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css" />
+
+		<style>
+			/* ── Bibliography styles ───────────────────────────────────── */
+			cite[key] {
+				font-style: normal;
+				font-weight: 600;
+				color: #7ecfff;
+				font-size: 0.85em;
+				line-height: 0;
+			}
+
+			.bibliography {
+				text-align: left;
+				font-size: 0.48em;
+				line-height: 1.7;
+			}
+
+			ol.bib-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+
+			ol.bib-list li {
+				margin-bottom: 0.6em;
+				padding-left: 2.5em;
+				position: relative;
+			}
+
+			.bib-num {
+				position: absolute;
+				left: 0;
+				font-weight: 700;
+				color: #7ecfff;
+				min-width: 2em;
+			}
+
+			ol.bib-list a {
+				color: #7ecfff;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<!-- ── Title slide ─────────────────────────────────────────── -->
+				<section>
+					<h1>My Research Talk</h1>
+					<p>A demonstration of automatic BibTeX citations in Reveal.js</p>
+				</section>
+
+				<!-- ── Slide with inline citations ────────────────────────── -->
+				<section>
+					<h2>Background</h2>
+					<p>
+						Deep learning has transformed modern AI
+						<cite key="lecun2015"></cite>. Recent work on large language models has shown remarkable few-shot generalisation <cite key="brown2021"></cite>.
+					</p>
+				</section>
+
+				<!-- ── Another slide with citations ───────────────────────── -->
+				<section>
+					<h2>Related Work</h2>
+					<ul>
+						<li>
+							Neural architecture advances have accelerated
+							<cite key="smith2023"></cite>
+						</li>
+						<li>
+							For a comprehensive treatment, see
+							<cite key="jones2022"></cite>
+						</li>
+						<li>
+							Foundation models changed the field
+							<cite key="brown2021"></cite>
+							<!-- same key reused — same number is assigned -->
+						</li>
+					</ul>
+				</section>
+
+				<!-- ── References slide ────────────────────────────────────── -->
+				<section>
+					<h2>References</h2>
+					<!--
+        The plugin populates this div automatically with all cited works,
+        numbered in the order they first appear in the slides.
+      -->
+					<div class="bibliography"></div>
+				</section>
+			</div>
+			<!-- /.slides -->
+		</div>
+		<!-- /.reveal -->
+
+		<!-- Reveal.js core -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+
+		<!-- Your local bibliography plugin -->
+		<script src="plugin/bibliography/bibliography.js"></script>
+
+		<script>
+			Reveal.initialize({
+				hash: true,
+				transition: 'slide',
+
+				// ── Bibliography plugin config ──────────────────────────────
+				bibliography: {
+					bibtex: 'refs.bib', // path to your .bib file
+					style: 'ieee', // 'apa' | 'ieee' (visual only, same output for now)
+				},
+
+				plugins: [RevealBibliography],
+			});
+		</script>
+	</body>
+</html>
